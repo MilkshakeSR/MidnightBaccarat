@@ -31,10 +31,11 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 - **Your bankroll**: start with 100K up to 1B, or ∞ Unlimited. Top up for free whenever you like.
 - **Honest maths**: a Rules card with the exact probability and house edge of every bet, computed by enumerating every possible hand and confirmed by a 10-million-hand simulation.
 - **A lively table**: virtual players with their own little bets, cheers and groans (optional), a golden dragon and a panda for the themed wins, and a gold burst for big ones.
-- **Fun extras**: 30 achievements, a win-streak flame, a guided 3-hand tutorial, statistics by bet and room with a balance chart, and your last 200 hands with step-by-step replays that explain every draw.
+- **Fun extras**: 30 achievements, a win-streak flame, tutorials (three guided hands on practice chips with "Show me", and a tour of the table), statistics by bet and room with a balance chart, and your last 200 hands with step-by-step replays that explain every draw.
 - **Fair dealing**: the shoe is shuffled with Fisher–Yates from a cryptographically seeded generator. Its order is fixed when shuffled and never changes based on your bets or balance.
 - **Original everything**: cards, chips, art, sound effects and lounge music were all made for this game. Optional dealer voice using your computer's voices.
 - **Comfortable**: fullscreen on any display from a 13" MacBook Air to ultrawide, mouse, keyboard and controller, larger text, reduce motion, high-contrast cards, a 4-colour deck and colour-blind-friendly scoreboards.
+- **Part of the Midnight family**: built on Midnight Core, so settings (display, sound, accessibility, wellbeing, updates) are shared with every Midnight game, with optional time reminders, reality checks and a session limit.
 
 ## Requirements
 
@@ -56,11 +57,13 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 
 ## Updates
 
-Midnight Baccarat checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check now**). When there's an update, it shows what's new and a **Download update** button, but never in the middle of a hand. Download, then install it the same way as above; your game and settings are kept.
+Midnight Baccarat checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check Now**). When there's an update, it shows what's new and an **Update Now** button, but never in the middle of a hand. Update Now downloads the new version, checks its signature, installs it and restarts the game; your game and settings are kept. If anything goes wrong, the previous version is put back.
+
+Updating from 1.0.0: install 1.1.0 once the usual way (1.0.0 offers the download); Update Now works from then on.
 
 ## Privacy
 
-Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version number. No accounts, analytics or tracking.
+Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version (and, when you choose Update Now, downloads it). No accounts, analytics or tracking.
 
 ## Play responsibly
 
